@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-01
+
+### Fixed
+- A Teams call recording no longer stops by itself when you mute. Teams releases the microphone on mute, and Meeting Pilot took that for the end of the call: 15 seconds later it saved the recording and the rest of the meeting was lost. The call now counts as over only once its Leave button is gone too.
+- A Teams call you join already muted is detected and the Record banner appears; it used to wait until you spoke.
+- Meeting Pilot no longer slows down or freezes while Teams is open. Every two seconds it read Teams' windows on the thread that draws the app, even with no call, and waited up to 6 seconds for each answer when Teams was busy. That reading now happens in the background, only while Teams is using audio, and gives up after a second.
+- Music and other Mac audio stay in full quality in Bluetooth headphones (AirPods and others) while you record. Recording used the headphones' microphone, which switches them to call quality, mono and muffled, until the recording ends; Meeting Pilot now records your voice with the Mac's microphone instead. On a Mac without a microphone the headphones' is still used.
+- Stop ends a recording at once. The app used to stay in "recording" until the audio was converted and saved, a minute or more after a long call, so Stop seemed to do nothing, the live sidebar stayed open and the next call could not be recorded. Saving now continues in the background, and quitting waits until it is done.
+- Plugging in or removing headphones during a recording no longer stops the microphone: it picks up the new device and goes on.
+
+### Added
+- The welcome tour shows the newer ways to bring in content: YouTube links, video screens and the browser extension.
+
 ### Changed
 - Meeting Pilot stays free, but its development moves to a private repository so a Pro version can be built. Releases, issues and this changelog stay on GitHub, and the app keeps updating from there as before. New versions are free to download and use but are no longer open source; versions up to and including 0.5.4 remain available under the MIT License.
 

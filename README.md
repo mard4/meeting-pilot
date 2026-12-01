@@ -5,6 +5,7 @@
 </p>
 
 <h1 align="center">Meeting Pilot</h1>
+<h3 align="center">Every call, class and video, turned into notes you can ask.</h3>
 <p align="center">
   <a href="https://meetingpilotapp.com">🌐 Website</a> ·
   <a href="https://meetingpilotapp.com/support/">☕ Support</a> ·
@@ -16,8 +17,6 @@
   <a href="https://martidan.gumroad.com/l/meetingpilot"><img src="https://img.shields.io/badge/Support-Gumroad-ff90e8?style=for-the-badge&logo=gumroad&logoColor=black" alt="Support on Gumroad" /></a>
 </p>
 
-<!-- <h3 align="center">Your meetings. Your data.</h3> -->
-
 <p align="center">
   <img src="docs/assets/readme/hero-demo.gif" alt="A Teams call is detected, recorded with a live transcript and notes, then published to Notion and Obsidian, and the meeting chat answers a question about it with sources" width="100%" />
 </p>
@@ -27,19 +26,20 @@ curl -fsSL https://raw.githubusercontent.com/mard4/meeting-pilot/main/macos/Meet
 ```
 
 <p align="center">
-  Local-first meeting and lecture notes for macOS. From call or class to notes to answers.
+  Calls, lectures, YouTube videos and podcasts become notes in your Journal, Notion, Obsidian or Apple Notes. Ask across all of them, and every answer shows where it came from.
 </p>
 <table align="center">
   <tr>
+    <td align="center"><img src="docs/assets/readme/icons/nocloud.svg" width="40" alt="" /><br /><sub><b>On your Mac</b></sub></td>
     <td align="center"><img src="docs/assets/readme/icons/nobot.svg" width="40" alt="" /><br /><sub><b>No bot</b></sub></td>
-    <td align="center"><img src="docs/assets/readme/icons/nocloud.svg" width="40" alt="" /><br /><sub><b>Zero cloud</b></sub></td>
     <td align="center"><img src="docs/assets/readme/icons/free.svg" width="40" alt="" /><br /><sub><b>Free</b></sub></td>
-    <td align="center"><img src="docs/assets/readme/icons/apple.svg" width="40" alt="" /><br /><sub><b>MacOS </b></sub></td>
+    <td align="center"><img src="docs/assets/readme/icons/apple.svg" width="40" alt="" /><br /><sub><b>macOS 14+</b></sub></td>
   </tr>
 </table>
 
 <p align="center">
   <a href="https://meetingpilotapp.com/">Website</a> ·
+  <a href="https://chromewebstore.google.com/detail/ipnadmfmihedhmlppdjoldfnjpmjghen">Add to Chrome</a> ·
   <a href="docs/SETUP.md">Setup</a> ·
   <a href="docs/CHANGELOG.md">Changelog</a>
 </p>
@@ -49,9 +49,9 @@ curl -fsSL https://raw.githubusercontent.com/mard4/meeting-pilot/main/macos/Meet
 
 ---
 
-<h2 align="center">Join the call. That's it.</h2>
+<h2 align="center">Calls, classes, videos, podcasts.</h2>
 
-<p align="center">Teams calls are detected and recorded on their own. Lectures, in-person meetings and files made elsewhere take one click.</p>
+<p align="center">Each one becomes a note in the same Journal, ready to ask. Teams calls are recorded on their own. A lecture or any other call takes one click on Record, and a video, a podcast or a YouTube link comes in with Import.</p>
 
 <p align="center"><img src="docs/assets/readme/overview.png" alt="Overview with Import and Record, the processing pipeline and today's meetings with their project, topic and publish targets" width="100%" /></p>
 
