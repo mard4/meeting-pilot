@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-24
+
+### Fixed
+- Meeting Pilot no longer quits as a recording starts. When the microphone changed at that moment, as happens with headphones, macOS refused the way 0.6.0 connected to it and closed the app. The microphone is now connected in the format it really has, and tried again on the default one if that fails.
+- If the microphone cannot be started, a call is still recorded with the Mac's audio, and a notification says that your voice is missing. The recording used to fail altogether.
+- A Teams recording stops by itself after the call again. Since 0.6.0 any button containing the word "leave", such as "Annual leave" in the calendar or "Leave team" in a menu, was taken for the call's Leave button and kept the recording going. Only the real button counts now, and a recording also ends once Teams has used neither the microphone nor the speakers for over a minute.
+- A call recorded while you are muted and nobody is talking is treated as a call, so it stops by itself too.
+- A recording interrupted by a crash or a forced quit is recovered the next time Meeting Pilot opens. Its audio used to be lost.
+- Custom summary instructions with several lines or quotation marks are kept as written. Only the first line was read back, and some texts made the app close at every launch.
+- Pressing Record no longer freezes the app while Teams is busy, and reading Teams' windows has an overall time limit.
+
+### Changed
+- Meeting Pilot does less work in the background: it reads a meeting again only when its files change, starts fewer helper processes, writes the live transcript once a second and looks through Teams' windows less often.
+
 ## [0.6.0] - 2026-12-01
 
 ### Fixed
